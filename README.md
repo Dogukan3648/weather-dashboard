@@ -4,15 +4,20 @@ A modern and responsive weather application built with **React** that allows use
 
 This project was developed to practice modern React concepts such as component-based architecture, state management, API integration, routing, persistent storage, and end-to-end testing while building a clean and user-friendly interface.
 
+## 🔗 Live Demo
+
+> _Coming Soon_
+> _(Deploy to Vercel and add the live URL here.)_
+
 ---
 
 ## 🚀 Features
 
-- 🔍 Search weather by city name
-- 🌡️ Display current temperature and weather details
+- 🔍 Search current weather by city name
+- 🌡️ View detailed weather information
 - ⭐ Add and remove favorite cities
-- 💾 Persist favorites with Local Storage
-- 📱 Fully responsive design
+- 💾 Persist favorite cities using Local Storage
+- 📱 Fully responsive design for desktop and mobile
 - ⚡ Loading and error handling
 - 🚧 Custom 404 page
 - ✅ End-to-End testing with Cypress
@@ -36,8 +41,7 @@ This project was developed to practice modern React concepts such as component-b
 ```text
 src
 ├── api
-│   ├── weatherApi.js
-│   └──
+│   └── weatherApi.js
 ├── assets
 ├── components
 ├── pages
@@ -52,7 +56,7 @@ src
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/weather-dashboard.git
+git clone https://github.com/Dogukan3648/weather-dashboard.git
 ```
 
 Navigate to the project folder:
@@ -97,8 +101,6 @@ VITE_OPENWEATHER_API_KEY=your_api_key
 
 ---
 
----
-
 ## 🎯 Key Concepts
 
 During this project, I improved my understanding of:
@@ -107,7 +109,7 @@ During this project, I improved my understanding of:
 - State management with `useState`
 - Side effects with `useEffect`
 - React Router
-- API requests with Axios
+- API integration with Axios
 - Adapter Pattern
 - Local Storage
 - Responsive UI with Tailwind CSS
@@ -117,14 +119,16 @@ During this project, I improved my understanding of:
 
 ## 🚀 Future Improvements
 
-- 5-day weather forecast
-- Dark mode
-- Temperature unit conversion (°C / °F)
-- Geolocation support
-- Weather charts
+- 🌦️ 5-day weather forecast
+- 🌙 Dark mode
+- 🌡️ Temperature unit conversion (°C / °F)
+- 📍 Geolocation support
+- 📊 Weather charts
+- 🌐 Multi-language support
+- 🕘 Recent search history
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
